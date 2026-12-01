@@ -90,6 +90,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0018-4sum) |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0049-group-anagrams) |
@@ -214,6 +216,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0392-is-subsequence) |
@@ -306,4 +309,8 @@
 |  |
 | ------- |
 | [0641-design-circular-deque](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0641-design-circular-deque) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
