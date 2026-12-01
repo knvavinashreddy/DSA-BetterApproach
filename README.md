@@ -29,6 +29,7 @@
 | [0682-baseball-game](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0682-baseball-game) |
 | [0875-koko-eating-bananas](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0918-maximum-sum-circular-subarray) |
+| [1487-making-file-names-unique](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1487-making-file-names-unique) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -120,6 +121,7 @@
 | [0771-jewels-and-stones](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0771-jewels-and-stones) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1487-making-file-names-unique](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1487-making-file-names-unique) |
 | [1903-largest-odd-number-in-string](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1903-largest-odd-number-in-string) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Stack
@@ -146,6 +148,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0771-jewels-and-stones) |
+| [1487-making-file-names-unique](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1487-making-file-names-unique) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Binary Search
 |  |
