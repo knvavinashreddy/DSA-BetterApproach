@@ -1,23 +1,33 @@
 class Solution {
 public:
     bool isValid(string s) {
-        stack<char> st;
-
+        stack<int> st;
         for(auto a : s){
-            if(a == '(' || a == '[' || a == '{'){
+            if(a == '(' || a == '{' || a == '['){
                 st.push(a);
             }
             else{
                 if(st.empty()){
+                    
                     return false;
                 }
-                int topVal = st.top();
-                st.pop();
-                if((a == ')' && topVal != '(') || (a == ']' && topVal != '[') || (a == '}' && topVal != '{')){
+                char topVal = st.top();
+                if(a == '}' && topVal == '{' || a == ')' && topVal == '(' ||  a == ']' && topVal == '['){
+                    st.pop();
+                }
+                else{
                     return false;
                 }
             }
         }
-        return st.empty();
+  
+        if(st.empty()){
+            return true;
+        }
+        else{
+            return false;
+        }
+
     }
+
 };
