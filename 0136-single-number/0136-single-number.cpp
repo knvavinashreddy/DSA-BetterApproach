@@ -1,16 +1,28 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        map<int,int> freq;
+        
+        int n = nums.size();
+
+        set<int> s;
 
         for(int i=0;i<nums.size();i++){
-            freq[nums[i]]++;
+           if(s.find(nums[i]) == s.end()){
+            s.insert(nums[i]);
+           }
+           else{
+                auto it = s.find(nums[i]);
+                s.erase(it);
+           }
         }
-        for(auto a : freq){
-            if(a.second == 1){
-                return a.first;
-            }
-        }
-        return 0;
+
+
+        
+        auto it = s.begin();
+
+        return *it;
+
+        
+
     }
 };
