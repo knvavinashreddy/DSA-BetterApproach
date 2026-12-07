@@ -34,6 +34,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3115-maximum-prime-difference](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/3115-maximum-prime-difference) |
+| [3159-find-occurrences-of-an-element-in-an-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Divide and Conquer
@@ -152,6 +153,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0771-jewels-and-stones) |
 | [1487-making-file-names-unique](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1487-making-file-names-unique) |
+| [3159-find-occurrences-of-an-element-in-an-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Binary Search
 |  |
