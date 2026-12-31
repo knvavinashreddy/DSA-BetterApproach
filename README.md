@@ -29,6 +29,7 @@
 | [0682-baseball-game](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0682-baseball-game) |
 | [0875-koko-eating-bananas](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0918-maximum-sum-circular-subarray) |
+| [1480-running-sum-of-1d-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1480-running-sum-of-1d-array) |
 | [1487-making-file-names-unique](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1487-making-file-names-unique) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -169,6 +170,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0560-subarray-sum-equals-k) |
+| [1480-running-sum-of-1d-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1480-running-sum-of-1d-array) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Sliding Window
 |  |
