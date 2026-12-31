@@ -22,6 +22,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0560-subarray-sum-equals-k) |
@@ -169,6 +170,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/1480-running-sum-of-1d-array) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -315,6 +317,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0232-implement-queue-using-stacks) |
+| [0303-range-sum-query-immutable](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0303-range-sum-query-immutable) |
 | [0641-design-circular-deque](https://github.com/avinashreddykonala1-coder/DSA-BetterApproach/tree/master/0641-design-circular-deque) |
 ## Linked List
 |  |
