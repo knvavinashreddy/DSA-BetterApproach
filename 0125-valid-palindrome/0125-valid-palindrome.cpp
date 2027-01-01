@@ -1,22 +1,27 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        string result = "";
-        for(char a : s){
+        string ans = "";
+
+        for(auto a : s){
             if(isalnum(a)){
-                result += tolower(a);
+                ans += tolower(a);
             }
         }
 
-        int left = 0;
-        int right = result.size() -1 ;
-        while(left<right){
-            if(result[left] != result[right]){
+        int i=0;
+        int j=ans.size()-1;
+
+        for(int k=0;k<ans.size();k++){
+            if(ans[i] != ans[j]){
                 return false;
             }
-            left++;
-            right--;
+            i++;
+            j--;
         }
+
         return true;
+
+
     }
 };
