@@ -1,19 +1,28 @@
 class Solution {
 public:
     vector<int> intersection(vector<int>& nums1, vector<int>& nums2) {
-        set<int> s;
-        vector<int> v;
-        for(auto a : nums1){
-            s.insert(a);
-        }
 
-        for(auto a : nums2){
-
-            if(s.count(a) == 1){
-                v.push_back(a);
-                s.erase(a);
+        sort(nums1.begin(),nums1.end());
+        sort(nums2.begin(),nums2.end());
+        
+        vector<int> ans;
+        int left =0,right = 0;
+        while(left < nums1.size() && right < nums2.size()){
+            if(nums1[left] == nums2[right]){
+                if(ans.empty() || ans.back() != nums1[left]){
+                    ans.push_back(nums1[left]);
+                }
+                left++;
+                right++;
+            }
+            else if (nums1[left] < nums2[right]){
+                left++;
+            }
+            else{
+                right++;
             }
         }
-        return v;
+
+        return ans;
     }
 };
